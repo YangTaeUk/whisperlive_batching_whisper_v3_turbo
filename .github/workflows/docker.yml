@@ -36,7 +36,7 @@ jobs:
         with:
           context: .
           push: true
-          tags: ghcr.io/YangTaeUk/whisperlive-preloaded:latest
+          tags: ghcr.io/yangtaeuk/whisperlive-preloaded:latest
 
       # Build and push to Docker Hub
       - name: Build and push to Docker Hub
